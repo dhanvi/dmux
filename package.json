@@ -94,7 +94,7 @@
     "tsx": "^4.7.0",
     "typescript": "^5.9.2",
     "vite": "^6.0.7",
-    "vitest": "^1.6.1"
+    "vitest": "^4.1.11"
   },
   "packageManager": "pnpm@10.14.0"
 }
